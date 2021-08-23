@@ -1,1 +1,2 @@
-Welcome to the r-pan-scaffolding wiki!
+- 参考**快速开始**来快速搭建个人网盘环境
+- 参考**二次开发**来了解二次开发的模块以及规则
